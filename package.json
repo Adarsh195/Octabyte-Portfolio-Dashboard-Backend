@@ -1,0 +1,26 @@
+{
+  "name": "dpd",
+  "version": "1.0.0",
+  "description": "Dynamic Portfolio Dashboard",
+  "main": "index.ts",
+  "scripts": {
+    "test": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "yes"
+  },
+  "author": "adarsh singhai",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.2"
+  },
+  "keywords": []
+}
